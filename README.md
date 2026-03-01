@@ -63,10 +63,10 @@ This project is fully containerized. You just need Docker and Docker Compose ins
 2. **Create the environment file** (required — this file is not committed to git):
    ```bash
    # Windows (PowerShell / CMD)
-   copy .env.production.example .env.production
+   Copy-Item .env.production.example backend\.env
 
    # Linux / macOS
-   cp .env.production.example .env.production
+   cp .env.production.example backend\.env
    ```
 
 3. Start the services using Docker Compose:
