@@ -56,6 +56,7 @@ This project is fully containerized. You just need Docker and Docker Compose ins
 
 1. Clone the repository and navigate to the project directory:
    ```bash
+   copy .env.production.example .env.production
    cd TicketBridge
    ```
 
