@@ -1,0 +1,38 @@
+=== BOOKINGS TABLE ===
+(0, 'id', 'INTEGER', 1, None, 1)
+(1, 'user_id', 'INTEGER', 1, None, 0)
+(2, 'movie_id', 'INTEGER', 1, None, 0)
+(3, 'seat_number', 'VARCHAR', 1, None, 0)
+(4, 'booking_time', 'DATETIME', 0, None, 0)
+(5, 'booking_status', 'VARCHAR', 0, None, 0)
+(6, 'email', 'VARCHAR', 0, None, 0)
+(7, 'mobile_number', 'VARCHAR', 0, None, 0)
+(8, 'seat_category', 'VARCHAR', 0, None, 0)
+(9, 'price_per_ticket', 'INTEGER', 0, None, 0)
+(10, 'total_amount', 'INTEGER', 0, None, 0)
+(11, 'payment_status', 'VARCHAR', 0, None, 0)
+(12, 'created_at', 'DATETIME', 0, None, 0)
+
+=== MOVIES TABLE ===
+(0, 'id', 'INTEGER', 1, None, 1)
+(1, 'title', 'VARCHAR', 1, None, 0)
+(2, 'description', 'VARCHAR', 1, None, 0)
+(3, 'show_date', 'DATE', 1, None, 0)
+(4, 'show_time', 'TIME', 1, None, 0)
+(5, 'total_seats', 'INTEGER', 1, None, 0)
+(6, 'location', 'VARCHAR', 1, None, 0)
+(7, 'theater_name', 'VARCHAR', 1, None, 0)
+(8, 'genre', 'VARCHAR', 0, None, 0)
+(9, 'language', 'VARCHAR', 0, None, 0)
+(10, 'duration', 'VARCHAR', 0, None, 0)
+(11, 'image_url', 'VARCHAR', 0, None, 0)
+
+=== SAMPLE BOOKINGS (user_id=4) ===
+(12, 4, 10, 'B1', 'CONFIRMED', '2026-02-27 17:15:37.541454')
+(13, 4, 10, 'B2', 'CONFIRMED', '2026-02-27 17:15:37.541459')
+
+=== ALL USERS ===
+(1, 'admin@ticketbridge.com')
+(3, 'sendhur.palanisamy@gmail.com')
+(2, 'sendhurvelanap@gmail.com')
+(4, 'verify_final@gmail.com')

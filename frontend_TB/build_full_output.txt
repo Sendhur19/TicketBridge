@@ -1,0 +1,71 @@
+﻿node.exe : node:intern
+al/modules/cjs/loader:
+1451
+At C:\Users\Sendhurvel
+an.A.P\Downloads\Enhan
+ce TicketBridge 
+UI\run_build.ps1:2 
+char:11
++ $output = & node nod
+e_modules/vite/bin/vit
+e.js build 2>&1 | 
+Out-Strin ...
++           ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (node:inter   
+ nal/modules/cjs/l    
+oader:1451:String    
+) [], RemoteExcep    
+tion
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  throw err;
+  ^
+
+Error: Cannot find 
+module 'C:\Users\Sendh
+urvelan.A.P\Downloads\
+Enhance TicketBridge U
+I\node_modules\vite\bi
+n\vite.js'
+    at Module._resolve
+Filename (node:interna
+l/modules/cjs/loader:1
+448:15)
+    at 
+defaultResolveImpl (no
+de:internal/modules/cj
+s/loader:1059:19)
+    at resolveForCJSWi
+thHooks (node:internal
+/modules/cjs/loader:10
+64:22)
+    at Module._load (n
+ode:internal/modules/c
+js/loader:1234:25)
+    at TracingChannel.
+traceSync (node:diagno
+stics_channel:328:14)
+    at wrapModuleLoad 
+(node:internal/modules
+/cjs/loader:245:24)
+    at Module.executeU
+serEntryPoint [as 
+runMain] (node:interna
+l/modules/run_main:154
+:5)
+    at node:internal/m
+ain/run_main_module:33
+:47 {
+  code: 
+'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.13.1
+

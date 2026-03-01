@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment / Secrets — NEVER commit real .env files
+.env
+.env.production
+.env.local
+.env.*
+# Allow the example template (no real secrets inside)
+!.env.production.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+
+# SQLite local database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+backend_logs.txt
+build_output.txt
+
+# IDE
+.vscode/
+.idea/
