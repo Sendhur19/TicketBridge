@@ -56,11 +56,20 @@ This project is fully containerized. You just need Docker and Docker Compose ins
 
 1. Clone the repository and navigate to the project directory:
    ```bash
-   copy .env.production.example .env.production
+   git clone <repo-url>
    cd TicketBridge
    ```
 
-2. Start the services using Docker Compose:
+2. **Create the environment file** (required — this file is not committed to git):
+   ```bash
+   # Windows (PowerShell / CMD)
+   copy .env.production.example .env.production
+
+   # Linux / macOS
+   cp .env.production.example .env.production
+   ```
+
+3. Start the services using Docker Compose:
    ```bash
    docker-compose up --build
    ```

@@ -1,7 +1,13 @@
+x-env: &env
+  env_file:
+    - .env.production
+
 services:
   db:
     image: postgres:15-alpine
     container_name: ticketbridge-db
+    env_file:
+      - .env.production
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
@@ -26,6 +32,8 @@ services:
     build:
       context: ./backend
     container_name: ticketbridge-backend
+    env_file:
+      - .env.production
     command: >
       sh -c "python /app/wait_for_db.py &&
              alembic upgrade head &&
@@ -52,7 +60,9 @@ services:
     build:
       context: ./backend
     container_name: ticketbridge-worker
-    command: celery -A app.workers.tasks.celery_app worker --loglevel=info
+    env_file:
+      - .env.production
+    command: celery -A app.core.celery_app worker --loglevel=info
     volumes:
       - ./backend:/app
     environment:
@@ -72,6 +82,8 @@ services:
     build:
       context: ./frontend_TB
     container_name: ticketbridge-frontend
+    env_file:
+      - .env.production
     volumes:
       - ./frontend_TB:/app
       - /app/node_modules
